@@ -1,0 +1,20 @@
+{
+    "workbench.colorTheme": "Dracula Theme",
+    "editor.fontSize": 16,
+    "editor.lineHeight": 18,
+    "editor.formatOnSave": true,
+    "editor.rulers": [
+        80,
+        120
+    ],
+    "editor.tabSize": 2,
+    "editor.renderLineHighlight": "gutter",
+    "terminal.integrated.fontSize": 14,
+    "breadcrumbs.enabled": true,
+    "workbench.iconTheme": "vscode-icons",
+    "window.zoomLevel": 0.25,
+    "liveServer.settings.donotShowInfoMsg": true,
+
+    "mocha-snippets.semicolon": true,
+
+}
